@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <title>NyvexPrint 3D – Imprimări 3D Profesionale</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="NyvexPrint 3D - Imprimări 3D profesionale în Râmnicu Vâlcea. Figurine, piese, cadouri personalizate." />
+  <style>
+    :root {
+      --bg: #0b0f1a;
+      --card: #12182a;
+      --primary: #7c3aed;
+      --accent: #22d3ee;
+      --text: #e5e7eb;
+      --muted: #9ca3af;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: Arial, Helvetica, sans-serif; }
+
+    body {
+      background: linear-gradient(120deg, #05070f, #0b0f1a);
+      color: var(--text);
+    }
+
+    header {
+      padding: 20px;
+      background: rgba(0,0,0,0.6);
+      backdrop-filter: blur(10px);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .nav {
+      max-width: 1100px;
+      margin: auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .logo {
+      font-size: 1.6rem;
+      font-weight: bold;
+      color: var(--accent);
+    }
+
+    .nav a {
+      color: var(--text);
+      text-decoration: none;
+      margin-left: 20px;
+      font-size: 0.95rem;
+      opacity: 0.9;
+    }
+
+    .nav a:hover { color: var(--accent); }
+
+    section {
+      max-width: 1100px;
+      margin: auto;
+      padding: 60px 20px;
+    }
+
+    .hero {
+      text-align: center;
+      padding-top: 90px;
+      padding-bottom: 120px;
+    }
+
+    .hero h1 {
+      font-size: 2.8rem;
+      margin-bottom: 16px;
+      background: linear-gradient(90deg, var(--accent), var(--primary));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero p {
+      color: var(--muted);
+      max-width: 700px;
+      margin: auto;
+      margin-bottom: 30px;
+    }
+
+    .btn {
+      background: linear-gradient(90deg, var(--primary), var(--accent));
+      border: none;
+      color: white;
+      padding: 14px 28px;
+      border-radius: 10px;
+      cursor: pointer;
+      font-size: 1rem;
+      text-decoration: none;
+      margin: 5px;
+      display: inline-block;
+    }
+
+    .btn.secondary {
+      background: transparent;
+      border: 1px solid var(--accent);
+    }
+
+    h2 {
+      font-size: 2rem;
+      margin-bottom: 14px;
+      color: var(--accent);
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 20px;
+      margin-top: 30px;
+    }
+
+    .card {
+      background: var(--card);
+      padding: 24px;
+      border-radius: 20px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+      transition: 0.2s;
+    }
+
+    .card:hover {
+      transform: translateY(-6px);
+    }
+
+    .card h3 {
+      margin-bottom: 8px;
+      color: var(--accent);
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 14px;
+      margin-top: 25px;
+    }
+
+    .gallery div {
+      background: #0f172a;
+      border-radius: 14px;
+      padding: 20px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+      border: 1px dashed #1f2933;
+    }
+
+    .contact-box {
+      background: var(--card);
+      border-radius: 24px;
+      padding: 30px;
+      margin-top: 25px;
+      display: grid;
+      gap: 16px;
+    }
+
+    .contact-box a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    iframe {
+      width: 100%;
+      height: 700px;
+      border: none;
+      border-radius: 20px;
+      margin-top: 20px;
+      background: white;
+    }
+
+    footer {
+      background: #030712;
+      padding: 30px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="nav">
+      <div class="logo">NyvexPrint 3D</div>
+      <div>
+        <a href="#servicii">Servicii</a>
+        <a href="#galerie">Galerie</a>
+        <a href="#comanda">Comandă</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <h1>NyvexPrint 3D</h1>
+    <p>Imprimări 3D profesionale în Râmnicu Vâlcea. Figurine, piese, cadouri personalizate. Transformăm ideile tale în obiecte reale.</p>
+    <a class="btn" href="#comanda">Plasează o comandă</a>
+    <a class="btn secondary" href="https://wa.me/40748596333" target="_blank">WhatsApp rapid</a>
+  </section>
+
+  <section id="servicii">
+    <h2>Serviciile Noastre</h2>
+    <div class="cards">
+      <div class="card"><h3>Figurine 3D</h3><p>Figurine personalizate, gaming, personaje, cadouri speciale.</p></div>
+      <div class="card"><h3>Piese Funcționale</h3><p>Piese de schimb, adaptoare, suporturi, carcase, componente tehnice.</p></div>
+      <div class="card"><h3>Cadouri Personalizate</h3><p>Brelocuri, suporturi telefon, decorațiuni, obiecte unice.</p></div>
+    </div>
+  </section>
+
+  <section id="galerie">
+    <h2>Galerie</h2>
+    <div class="gallery">
+      <div>Figurina #1</div>
+      <div>Figurina #2</div>
+      <div>Cadou #1</div>
+      <div>Piesă #1</div>
+      <div>Model personalizat</div>
+    </div>
+    <p style="margin-top:14px; color: var(--muted);">(Aici vei putea adăuga poze reale cu lucrările tale.)</p>
+  </section>
+
+  <section id="comanda">
+    <h2>Plasează o Comandă</h2>
+    <p style="color: var(--muted);">Completează formularul de mai jos. Vei fi contactat rapid pe WhatsApp pentru confirmare.</p>
+
+    <!-- AICI SE VA INTRODUCE LINKUL REAL DE GOOGLE FORM -->
+    <iframe src="https://docs.google.com/forms/d/e/FORMULAR_ID_PRELUAT_DE_PE_GOOGLE_FORMS/viewform?embedded=true"></iframe>
+
+    <p style="margin-top:12px; color: var(--muted);">Dacă formularul nu se încarcă, scrie direct pe WhatsApp.</p>
+    <a class="btn" href="https://wa.me/40748596333" target="_blank">Trimite pe WhatsApp</a>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <div class="contact-box">
+      <div>📍 Locație: Rm. Vâlcea, România</div>
+      <div>📧 Email: <a href="mailto:nyvexprint3d@gmail.com">nyvexprint3d@gmail.com</a></div>
+      <div>📱 WhatsApp: <a href="https://wa.me/40748596333" target="_blank">0748 596 333</a></div>
+      <div>⏱ Program: Luni – Sâmbătă 10:00 – 18:00</div>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 NyvexPrint 3D • Toate drepturile rezervate
+  </footer>
+
+</body>
+</html>
